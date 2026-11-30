@@ -1,0 +1,51 @@
+{
+  "name": "RCS Number Checker API",
+  "brand": "Bubble Lookup",
+  "repository": "bubblelookup/rcs-number-checker-api",
+  "description": "Check whether phone numbers have RCS enabled and see the detected operating system when available.",
+  "official_site": "https://bubblelookup.com",
+  "canonical_docs": "https://bubblelookup.com/api-docs",
+  "base_url": "https://api.bubblelookup.com",
+  "auth": {
+    "type": "api_key",
+    "header": "X-API-Key",
+    "env": "BUBBLELOOKUP_API_KEY"
+  },
+  "endpoints": {
+    "bulk_submit": {
+      "method": "POST",
+      "path": "/api/v1/bulk-tasks"
+    },
+    "bulk_status": {
+      "method": "GET",
+      "path": "/api/v1/bulk-tasks/{id}"
+    },
+    "balance": {
+      "method": "GET",
+      "path": "/api/v1/balance"
+    }
+  },
+  "products": [
+    {
+      "code": "rcs_batch",
+      "name": "RCS Bulk Number Checker",
+      "mode": "bulk",
+      "input": "phone",
+      "landing_page": "https://bubblelookup.com/products/rcs_batch",
+      "fields": [
+        "identifier",
+        "registered",
+        "system"
+      ],
+      "bulk": {
+        "min_items": 1,
+        "max_items": 500000,
+        "min_billable": 500,
+        "country_required": true
+      }
+    }
+  ],
+  "pricing_url": "https://bubblelookup.com/pricing",
+  "license": "MIT",
+  "last_reviewed": "2026-11-30"
+}
