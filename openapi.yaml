@@ -1,7 +1,7 @@
 openapi: 3.0.3
 info:
   title: Bubble Lookup RCS Number Checker API
-  version: '2026-11-30'
+  version: '2026-12-14'
   description: Official Bubble Lookup contract for rcs_batch.
   contact:
     url: https://bubblelookup.com/api-docs
@@ -14,11 +14,10 @@ x-products:
   name: RCS Bulk Number Checker
   mode: bulk
   input: phone
-  landing_page: https://bubblelookup.com/products/rcs_batch
+  landing_page: https://bubblelookup.com/products/rcs
   fields:
   - identifier
   - registered
-  - system
   bulk:
     min_items: 1
     max_items: 500000

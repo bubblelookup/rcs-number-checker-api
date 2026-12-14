@@ -8,7 +8,9 @@
 - [Registration](https://bubblelookup.com/register): create an account and an API key.
 
 ## Products
-- `rcs_batch` — RCS Bulk Number Checker (phone number (E.164)): Check whether phone numbers have RCS enabled and see the detected operating system when available. Product page: https://bubblelookup.com/products/rcs_batch Bulk task: 1–500,000 entries, minimum billable 500.
+- `rcs_batch` — RCS Bulk Number Checker (phone number (E.164)): Check whether phone numbers have RCS enabled. Product page: https://bubblelookup.com/products/rcs Bulk task: 1–500,000 entries, minimum billable 500.
+
+RCS is available as a file task only. The CSV contains `identifier` and `registered`. A blank result means the check was inconclusive. The file contains no device OS information.
 
 ## Integration facts
 - Base URL: https://api.bubblelookup.com. Auth header: X-API-Key. Envelope: {code, msg, data}; code 0 is success.
@@ -16,4 +18,4 @@
 - GET /api/v1/balance returns data.balance_micros.
 - Read the API key from BUBBLELOOKUP_API_KEY; never expose it in browser code.
 
-Last reviewed: 2026-11-30.
+Last reviewed: 2026-12-14.

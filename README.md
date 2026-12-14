@@ -1,6 +1,6 @@
 # RCS Number Checker API | Bubble Lookup
 
-Check whether phone numbers have RCS enabled and see the detected operating system when available. This is the official Bubble Lookup example repository for asynchronous bulk file tasks, with runnable clients in seven languages.
+Check whether phone numbers have RCS enabled. This is the official Bubble Lookup example repository for asynchronous bulk file tasks, with runnable clients in seven languages.
 
 - **API documentation:** https://bubblelookup.com/api-docs
 - **API base URL:** `https://api.bubblelookup.com`
@@ -8,15 +8,17 @@ Check whether phone numbers have RCS enabled and see the detected operating syst
 - **Get an API key:** https://bubblelookup.com/register?utm_source=github&utm_medium=referral&utm_campaign=bubblelookup_rcs-number-checker-api
 - **Pricing:** https://bubblelookup.com/pricing
 
+RCS is available as a file task only. The CSV contains `identifier` and `registered`. A blank result means the check was inconclusive. The file contains no device OS information.
+
 ## Products in this repository
 
 | Product | Code | How it runs | Input | Product page |
 |---|---|---|---|---|
-| RCS Bulk Number Checker | `rcs_batch` | Bulk file task | phone number (E.164) | https://bubblelookup.com/products/rcs_batch |
+| RCS Bulk Number Checker | `rcs_batch` | Bulk file task | phone number (E.164) | https://bubblelookup.com/products/rcs |
 
 ## RCS Bulk Number Checker (`rcs_batch`)
 
-Check whether phone numbers have RCS enabled and see the detected operating system when available.
+Check whether phone numbers have RCS enabled.
 
 | Code | Entries per task | Minimum billable |
 |---|---|---|
@@ -94,9 +96,8 @@ curl "https://api.bubblelookup.com/api/v1/bulk-tasks/TASK_ID" \
 
 | Column | Example | Description |
 |---|---|---|
-| `identifier` | 12025550123 | The submitted phone number. |
+| `identifier` | 17205550186 | The submitted phone number. |
 | `registered` | true | Whether RCS is enabled. An empty value means the check could not determine the status. |
-| `system` | iOS | Detected operating system, such as iOS or Android, when available. |
 
 ## Limits, timeouts and errors
 
@@ -158,4 +159,4 @@ Process only identifiers you are authorized to check and follow applicable priva
 
 ---
 
-*Last reviewed: 2026-11-30 · Maintained by Bubble Lookup.*
+*Last reviewed: 2026-12-14 · Maintained by Bubble Lookup.*
